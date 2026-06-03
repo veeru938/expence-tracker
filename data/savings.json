@@ -1,0 +1,50 @@
+[
+  {
+    "id": "_1smj2pkhi",
+    "userId": "_i8kw8c8e6",
+    "name": "Emergency Fund",
+    "target": 50000,
+    "current": 8760,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "_k8grkpdyj",
+    "userId": "_gnhufuqkr",
+    "name": "Emergency fund",
+    "target": 8000,
+    "current": 0,
+    "date": "2026-12-03"
+  },
+  {
+    "id": "_wxe57a4r6",
+    "userId": "_qm97f0e4p",
+    "name": "Emergency Fund",
+    "target": 50000,
+    "current": 8760,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "_yzkx28osw",
+    "userId": "_vn2nkseni",
+    "name": "Emergency Fund",
+    "target": 50000,
+    "current": 8760,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "_yyyaqyg8j",
+    "userId": "_4rzri2lc1",
+    "name": "Emergency Fund",
+    "target": 50000,
+    "current": 8760,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "_kakdd0fax",
+    "userId": "_9smr1kny0",
+    "name": "Emergency Fund",
+    "target": 50000,
+    "current": 8760,
+    "date": "2026-11-30"
+  }
+]

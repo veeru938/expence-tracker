@@ -1,0 +1,86 @@
+[
+  {
+    "id": "_gnhufuqkr",
+    "email": "vswamyv52@gmail.com",
+    "passwordHash": "$2a$10$K9n06Oq9M/LF4HvxCeUATuuFz1eKRBDkDOeqEOF4a6U1FPIMVtXKK",
+    "budgets": {
+      "Food": 10000,
+      "Utilities": 15000,
+      "Transport": 20000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    },
+    "totalMonthlyBudget": 10000
+  },
+  {
+    "id": "_i8kw8c8e6",
+    "email": "testuser_1780507380579@test.com",
+    "passwordHash": "$2a$10$lpBCrOvWUkrOtm6F5Xb.vehb5iq5MX6h3LIemNFvLz3npBWNCRch.",
+    "budgets": {
+      "Food": 30000,
+      "Utilities": 15000,
+      "Transport": 8000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    }
+  },
+  {
+    "id": "_qm97f0e4p",
+    "email": "sudharshanvc1234@gmail.com",
+    "passwordHash": "$2a$10$8002oLoVlVhP3MqP.2bAy.xLMKXmnM6.37NTEu76QC7mPTC6TI5Hu",
+    "budgets": {
+      "Food": 30000,
+      "Utilities": 15000,
+      "Transport": 8000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    },
+    "totalMonthlyBudget": 50000
+  },
+  {
+    "id": "_vn2nkseni",
+    "email": "testuser_1780511189026@test.com",
+    "passwordHash": "$2a$10$lhnThB2TP.Te4R0mdVsBb.tDR2IS.fvpRrKQCU3NQC4iNfGfWeQ9u",
+    "budgets": {
+      "Food": 30000,
+      "Utilities": 15000,
+      "Transport": 8000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    },
+    "totalMonthlyBudget": 75000
+  },
+  {
+    "id": "_4rzri2lc1",
+    "email": "testuser_1780511756985@test.com",
+    "passwordHash": "$2a$10$h5M6./Sc4zuCIAYiygiaB.u5CUdiKyJsSGRYV0egu1hbBYoerTctC",
+    "budgets": {
+      "Food": 30000,
+      "Utilities": 15000,
+      "Transport": 8000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    },
+    "totalMonthlyBudget": 75000
+  },
+  {
+    "id": "_9smr1kny0",
+    "username": "veeru",
+    "email": "vvswamy934@gmail.com",
+    "passwordHash": "$2a$10$FehPqvSEg4Z1frgmpw2zYuovHhISc2QzWBnznBGf4vOWXHhpJMVEK",
+    "budgets": {
+      "Food": 30000,
+      "Utilities": 15000,
+      "Transport": 8000,
+      "Entertainment": 10000,
+      "Shopping": 20000,
+      "Miscellaneous": 10000
+    },
+    "totalMonthlyBudget": 50000
+  }
+]

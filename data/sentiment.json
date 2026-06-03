@@ -1,0 +1,314 @@
+[
+  {
+    "id": "_sfxb65h8t",
+    "userId": "_gnhufuqkr",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_vucopxqtv",
+    "userId": "_gnhufuqkr",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_oq5yopt01",
+    "userId": "_gnhufuqkr",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "_yybf6bhfb",
+    "userId": "_gnhufuqkr",
+    "text": "happy",
+    "sentiment": "Positive",
+    "score": 0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_fia03ppmk",
+    "userId": "_gnhufuqkr",
+    "text": "very sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_m5h8i8233",
+    "userId": "_gnhufuqkr",
+    "text": "intermidiate",
+    "sentiment": "Neutral",
+    "score": 0,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_fp4ofbxhh",
+    "userId": "_i8kw8c8e6",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_n2f2gi42q",
+    "userId": "_i8kw8c8e6",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_n4bmbf0nq",
+    "userId": "_i8kw8c8e6",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "_ep19nobzo",
+    "userId": "_gnhufuqkr",
+    "text": "very sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_uwevnesdm",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_koemvhn06",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_m9w4norg2",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_th1z08v3q",
+    "userId": "_gnhufuqkr",
+    "text": "-1",
+    "sentiment": "Neutral",
+    "score": 0,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_2agsxipse",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_vs61kbhhg",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_4az0d2c2u",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_sj9cz9tfo",
+    "userId": "_gnhufuqkr",
+    "text": "happy",
+    "sentiment": "Positive",
+    "score": 0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_efz3791ll",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_hjsbgojr9",
+    "userId": "_gnhufuqkr",
+    "text": "very bad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_t127piivk",
+    "userId": "_gnhufuqkr",
+    "text": "very bad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_jag1kjcvh",
+    "userId": "_gnhufuqkr",
+    "text": "ok",
+    "sentiment": "Neutral",
+    "score": 0,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_xmtlfaarg",
+    "userId": "_gnhufuqkr",
+    "text": "happy",
+    "sentiment": "Positive",
+    "score": 0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_o5onddhvo",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_9uloy2cfk",
+    "userId": "_qm97f0e4p",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_oytgunwbd",
+    "userId": "_qm97f0e4p",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_1d20pe1ge",
+    "userId": "_qm97f0e4p",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "_nkd8rhu6g",
+    "userId": "_gnhufuqkr",
+    "text": "sad",
+    "sentiment": "Negative",
+    "score": -0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_aukv7nqbj",
+    "userId": "_gnhufuqkr",
+    "text": "happy",
+    "sentiment": "Positive",
+    "score": 0.33,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_dt93yefmm",
+    "userId": "_gnhufuqkr",
+    "text": "normal",
+    "sentiment": "Neutral",
+    "score": 0,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "_etjwlicew",
+    "userId": "_vn2nkseni",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_vwsnimwxw",
+    "userId": "_vn2nkseni",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_k5kisg0vd",
+    "userId": "_vn2nkseni",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "_icd254b5v",
+    "userId": "_4rzri2lc1",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_kgefeh177",
+    "userId": "_4rzri2lc1",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_1j9peqleh",
+    "userId": "_4rzri2lc1",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "_a9hg0bf73",
+    "userId": "_9smr1kny0",
+    "text": "Had an amazing day today, got a bonus!",
+    "sentiment": "Positive",
+    "score": 0.85,
+    "date": "2026-05-19"
+  },
+  {
+    "id": "_fl5xev1vw",
+    "userId": "_9smr1kny0",
+    "text": "Feeling stressed out and tired after too much work.",
+    "sentiment": "Negative",
+    "score": -0.4,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "_ubrk94ko9",
+    "userId": "_9smr1kny0",
+    "text": "Just doing chores and catching up on movies.",
+    "sentiment": "Neutral",
+    "score": 0.1,
+    "date": "2026-06-01"
+  }
+]
